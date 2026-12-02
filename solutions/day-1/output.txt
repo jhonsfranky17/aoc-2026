@@ -1,0 +1,1 @@
+The product of the three most frequent IDs is: 369234600
